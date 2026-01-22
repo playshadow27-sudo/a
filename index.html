@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>🎁 Sorpresa</title>
+  <title>🌑 ECLIPSE: Fractured Realms</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -13,83 +13,94 @@
       align-items: center;
       justify-content: center;
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: linear-gradient(135deg, #667eea, #764ba2);
-      color: white;
+      background: radial-gradient(circle at top, #1a1a2e, #000);
+      color: #f5f5f5;
       overflow: hidden;
     }
     .card {
-      background: rgba(0,0,0,0.25);
-      padding: 2.5rem 3rem;
-      border-radius: 20px;
+      background: rgba(10,10,20,0.85);
+      padding: 3rem;
+      border-radius: 24px;
+      max-width: 600px;
       text-align: center;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+      box-shadow: 0 0 40px rgba(120,0,255,0.35);
       animation: float 4s ease-in-out infinite;
     }
-    h1 { font-size: 2.2rem; margin-bottom: 1rem; }
-    p { font-size: 1.1rem; margin-bottom: 2rem; }
-    button {
-      padding: 0.8rem 1.6rem;
+    h1 {
+      font-size: 2.4rem;
+      margin-bottom: 0.5rem;
+      letter-spacing: 1px;
+    }
+    h2 {
+      font-size: 1.2rem;
+      font-weight: normal;
+      opacity: 0.85;
+      margin-bottom: 1.5rem;
+    }
+    p {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 1.5rem 0;
+      text-align: left;
+    }
+    li {
+      margin: 0.6rem 0;
       font-size: 1rem;
-      border: none;
-      border-radius: 30px;
-      cursor: pointer;
-      background: #ffdd57;
-      color: #333;
-      transition: transform 0.2s, box-shadow 0.2s;
     }
-    button:hover {
-      transform: scale(1.05);
-      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    .highlight {
+      color: #c77dff;
+      font-weight: bold;
     }
-    #surprise {
-      display: none;
+    .footer {
       margin-top: 2rem;
-      font-size: 1.5rem;
-      animation: pop 0.6s ease forwards;
+      font-size: 0.9rem;
+      opacity: 0.8;
     }
-    .confetti {
-      position: absolute;
-      width: 10px;
-      height: 10px;
-      background: red;
-      top: -10px;
-      animation: fall 3s linear infinite;
+    .year {
+      margin-top: 1rem;
+      font-size: 1.3rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+      color: #ffd166;
     }
     @keyframes float {
       0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-10px); }
-    }
-    @keyframes pop {
-      from { transform: scale(0); opacity: 0; }
-      to { transform: scale(1); opacity: 1; }
-    }
-    @keyframes fall {
-      to { transform: translateY(110vh) rotate(360deg); }
+      50% { transform: translateY(-12px); }
     }
   </style>
 </head>
 <body>
   <div class="card">
-    <h1>👀 Tengo algo para ti</h1>
-    <p>Haz clic en el botón y descubre la sorpresa</p>
-    <button onclick="showSurprise()">Ver sorpresa</button>
-    <div id="surprise">🎉 ¡Eres increíble! 🎉</div>
-  </div>
+    <h1>🌑 ECLIPSE: FRACTURED REALMS</h1>
+    <h2>Un RPG de mundo abierto donde cada decisión importa</h2>
 
-  <script>
-    function showSurprise() {
-      const surprise = document.getElementById('surprise');
-      surprise.style.display = 'block';
-      for (let i = 0; i < 80; i++) {
-        const confetti = document.createElement('div');
-        confetti.className = 'confetti';
-        confetti.style.left = Math.random() * 100 + 'vw';
-        confetti.style.background = `hsl(${Math.random()*360},100%,50%)`;
-        confetti.style.animationDuration = (Math.random() * 2 + 2) + 's';
-        document.body.appendChild(confetti);
-        setTimeout(() => confetti.remove(), 4000);
-      }
-    }
-  </script>
+    <p>
+      Explora reinos gigantes, domina <span class="highlight">habilidades únicas</span>,
+      enfréntate a <span class="highlight">jefes colosales</span> y descubre una historia
+      que <span class="highlight">evoluciona con el tiempo</span>.
+    </p>
+
+    <ul>
+      <li>⚔️ Clases avanzadas</li>
+      <li>🌍 Mundo vivo y en expansión</li>
+      <li>🧠 Combate estratégico</li>
+      <li>👥 Cooperativo, clanes y PvP opcional</li>
+      <li>📖 Historia por capítulos</li>
+    </ul>
+
+    <p class="highlight">El eclipse se acerca… ¿qué lado elegirás?</p>
+
+    <div class="year">LANZAMIENTO · 2027</div>
+
+    <div class="footer">
+      Desarrollo inicia el <strong>1 de febrero</strong><br />
+      Creado por <strong>Aidan</strong>
+    </div>
+  </div>
 </body>
 </html>
